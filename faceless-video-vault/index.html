@@ -161,6 +161,8 @@ details{border-bottom:1px solid var(--greige);text-align:left;padding:18px 0}sum
 .about{background:#111;color:#fff}.about .eyebrow{color:#9A9A9A}.about .title em{color:#fff}
 .about-p{font-size:18px;line-height:1.6;color:#CFCFCF;max-width:620px;margin:0 auto 14px}
 .about-contact{margin:22px 0 0;font-size:16px}.about-contact a{color:#fff;font-weight:600;text-decoration:underline}
+.natal-vid{width:100%;max-width:300px;aspect-ratio:9/16;object-fit:cover;border-radius:18px;display:block;margin:0 auto;background:#111;box-shadow:0 14px 30px rgba(0,0,0,.18)}
+@media (max-width:900px){.natal-vid{max-width:240px}}
 </style><!-- Meta Pixel -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
@@ -228,7 +230,7 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
 </div></section>
 <section class="section natal" id="natal" aria-labelledby="natal-title"><div class="wrap">
 <div class="natal-box">
-<img src="assets/natal-capa.webp" width="720" height="720" loading="lazy" alt="Capa do pack Vídeos Prontos de Natal para Canva, com um celular mostrando um vídeo de presente sendo embrulhado">
+<video class="natal-vid" src="assets/video/natal-canva.mp4" poster="assets/natal-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo mostrando o pack de Natal aberto no Canva e cenas de Natal prontas para usar"></video>
 <div>
 <p class="eyebrow">Especial de Natal</p>
 <h2 class="title" id="natal-title">Vídeos Prontos de Natal para Canva</h2>
